@@ -24,4 +24,4 @@ This project presents an interactive Sales Analysis Dashboard developed using Mi
 ## Dashboard Screenshot
 ## Dashboard Preview
 
-![Power BI Sales Dashboard](Sales_Analysis_Dashboard.webp)
+![Power BI Sales Dashboard](Power-BI-Sales-Analysis-Dashboard.png)
